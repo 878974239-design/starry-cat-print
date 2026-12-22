@@ -1,0 +1,312 @@
+{
+  "parts": {
+    "01_Milk_Cat": {
+      "triangles": 159746,
+      "vertices": 79875,
+      "min_area_mm2": 3.36759233564114e-08,
+      "signed_volume_mm3": 40491.30327331889,
+      "open_or_misoriented_edges": 0,
+      "non_adjacent_intersections": 0,
+      "shells": 1,
+      "genus": 0,
+      "bbox_mm": [
+        -20.396312713623047,
+        -19.50150489807129,
+        0.0,
+        20.395488739013672,
+        22.209959030151367,
+        50.0
+      ]
+    },
+    "03_Copper_Star": {
+      "triangles": 19880,
+      "vertices": 9942,
+      "min_area_mm2": 8.56242650115746e-06,
+      "signed_volume_mm3": 742.5047584266626,
+      "open_or_misoriented_edges": 0,
+      "non_adjacent_intersections": 0,
+      "shells": 1,
+      "genus": 0,
+      "bbox_mm": [
+        -9.37227725982666,
+        -21.450000762939453,
+        2.5999999046325684,
+        9.367534637451172,
+        -16.75,
+        20.600000381469727
+      ]
+    },
+    "02_Ink_Eye_L": {
+      "triangles": 10774,
+      "vertices": 5389,
+      "min_area_mm2": 3.547871644710957e-08,
+      "signed_volume_mm3": 172.64665856507727,
+      "open_or_misoriented_edges": 0,
+      "non_adjacent_intersections": 0,
+      "shells": 1,
+      "genus": 0,
+      "bbox_mm": [
+        -11.130000114440918,
+        -17.372169494628906,
+        28.56999969482422,
+        -4.570000171661377,
+        -11.232170104980469,
+        35.130001068115234
+      ]
+    },
+    "01_Milk_Glint_L": {
+      "triangles": 10496,
+      "vertices": 5250,
+      "min_area_mm2": 1.3580522339040794e-05,
+      "signed_volume_mm3": 1.3790599992594188,
+      "open_or_misoriented_edges": 0,
+      "non_adjacent_intersections": 0,
+      "shells": 1,
+      "genus": 0,
+      "bbox_mm": [
+        -9.329999923706055,
+        -17.52191162109375,
+        32.33000183105469,
+        -8.130000114440918,
+        -16.101911544799805,
+        33.529998779296875
+      ]
+    },
+    "02_Ink_Eye_R": {
+      "triangles": 10774,
+      "vertices": 5389,
+      "min_area_mm2": 3.026662052614232e-08,
+      "signed_volume_mm3": 172.64668462590387,
+      "open_or_misoriented_edges": 0,
+      "non_adjacent_intersections": 0,
+      "shells": 1,
+      "genus": 0,
+      "bbox_mm": [
+        4.570000171661377,
+        -17.377071380615234,
+        28.56999969482422,
+        11.130000114440918,
+        -11.237071990966797,
+        35.130001068115234
+      ]
+    },
+    "01_Milk_Glint_R": {
+      "triangles": 10496,
+      "vertices": 5250,
+      "min_area_mm2": 1.358204504961266e-05,
+      "signed_volume_mm3": 1.379058532056618,
+      "open_or_misoriented_edges": 0,
+      "non_adjacent_intersections": 0,
+      "shells": 1,
+      "genus": 0,
+      "bbox_mm": [
+        6.369999885559082,
+        -17.52681541442871,
+        32.33000183105469,
+        7.570000171661377,
+        -16.106815338134766,
+        33.529998779296875
+      ]
+    },
+    "04_Mikan_Nose": {
+      "triangles": 6830,
+      "vertices": 3417,
+      "min_area_mm2": 8.21642256486647e-06,
+      "signed_volume_mm3": 10.793954534855319,
+      "open_or_misoriented_edges": 0,
+      "non_adjacent_intersections": 0,
+      "shells": 1,
+      "genus": 0,
+      "bbox_mm": [
+        -1.6187876462936401,
+        -17.337430953979492,
+        27.560503005981445,
+        1.6198885440826416,
+        -13.497430801391602,
+        29.940000534057617
+      ]
+    }
+  },
+  "paths": {
+    "03_Copper_Star": {
+      "insertion_direction": "+Y",
+      "samples": 49,
+      "stroke_mm": 12,
+      "max_collision_mm3": 0.0
+    },
+    "04_Mikan_Nose": {
+      "insertion_direction": "+Y",
+      "samples": 49,
+      "stroke_mm": 12,
+      "max_collision_mm3": 0.0
+    },
+    "02_Ink_Eye_L": {
+      "insertion_direction": "+Y",
+      "samples": 49,
+      "stroke_mm": 12,
+      "max_collision_mm3": 0.0
+    },
+    "02_Ink_Eye_R": {
+      "insertion_direction": "+Y",
+      "samples": 49,
+      "stroke_mm": 12,
+      "max_collision_mm3": 0.0
+    },
+    "01_Milk_Glint_L": {
+      "insertion_direction": "+Y",
+      "samples": 49,
+      "stroke_mm": 12,
+      "max_collision_mm3": 0.0
+    },
+    "01_Milk_Glint_R": {
+      "insertion_direction": "+Y",
+      "samples": 49,
+      "stroke_mm": 12,
+      "max_collision_mm3": 0.0
+    }
+  },
+  "pairs": [
+    [
+      "01_Milk_Cat",
+      "03_Copper_Star",
+      0.18,
+      0.0
+    ],
+    [
+      "01_Milk_Cat",
+      "02_Ink_Eye_L",
+      0.19994,
+      0.0
+    ],
+    [
+      "01_Milk_Cat",
+      "01_Milk_Glint_L",
+      0.4,
+      0.0
+    ],
+    [
+      "01_Milk_Cat",
+      "02_Ink_Eye_R",
+      0.19994,
+      0.0
+    ],
+    [
+      "01_Milk_Cat",
+      "01_Milk_Glint_R",
+      0.4,
+      0.0
+    ],
+    [
+      "01_Milk_Cat",
+      "04_Mikan_Nose",
+      0.12,
+      0.0
+    ],
+    [
+      "03_Copper_Star",
+      "02_Ink_Eye_L",
+      0.4,
+      0.0
+    ],
+    [
+      "03_Copper_Star",
+      "01_Milk_Glint_L",
+      0.4,
+      0.0
+    ],
+    [
+      "03_Copper_Star",
+      "02_Ink_Eye_R",
+      0.4,
+      0.0
+    ],
+    [
+      "03_Copper_Star",
+      "01_Milk_Glint_R",
+      0.4,
+      0.0
+    ],
+    [
+      "03_Copper_Star",
+      "04_Mikan_Nose",
+      0.4,
+      0.0
+    ],
+    [
+      "02_Ink_Eye_L",
+      "01_Milk_Glint_L",
+      0.06498,
+      0.0
+    ],
+    [
+      "02_Ink_Eye_L",
+      "02_Ink_Eye_R",
+      0.4,
+      0.0
+    ],
+    [
+      "02_Ink_Eye_L",
+      "01_Milk_Glint_R",
+      0.4,
+      0.0
+    ],
+    [
+      "02_Ink_Eye_L",
+      "04_Mikan_Nose",
+      0.4,
+      0.0
+    ],
+    [
+      "01_Milk_Glint_L",
+      "02_Ink_Eye_R",
+      0.4,
+      0.0
+    ],
+    [
+      "01_Milk_Glint_L",
+      "01_Milk_Glint_R",
+      0.4,
+      0.0
+    ],
+    [
+      "01_Milk_Glint_L",
+      "04_Mikan_Nose",
+      0.4,
+      0.0
+    ],
+    [
+      "02_Ink_Eye_R",
+      "01_Milk_Glint_R",
+      0.06498,
+      0.0
+    ],
+    [
+      "02_Ink_Eye_R",
+      "04_Mikan_Nose",
+      0.4,
+      0.0
+    ],
+    [
+      "01_Milk_Glint_R",
+      "04_Mikan_Nose",
+      0.4,
+      0.0
+    ]
+  ],
+  "pair_columns": [
+    "a",
+    "b",
+    "gap_capped_at_0.4_mm",
+    "intersection_mm3"
+  ],
+  "nominal_mm": {
+    "star_height": 18,
+    "slot_side_clearance": 0.25,
+    "slot_depth": 2.5,
+    "peg_extension": 2.2,
+    "eye_radial_clearance": 0.2,
+    "eye_diameter": 6.56,
+    "catchlight_diameter": 1.2,
+    "nose_pin_diameter": 1.7
+  }
+}
